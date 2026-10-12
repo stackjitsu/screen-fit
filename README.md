@@ -168,6 +168,10 @@ The retained read-only diagnostic is an inert template requiring an explicit
 calibration identity in a temporary rendered copy. Machine-specific live
 receipts are local, ignored artifacts; portable source has no captured IDs.
 
+## Development
+
+See [AGENTS.md](AGENTS.md) for the architecture map and contribution workflow.
+
 ## Tests (no live layout mutation)
 
 ```bash
