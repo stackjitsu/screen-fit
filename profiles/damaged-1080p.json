@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "reference": {"width": 1920, "height": 1080, "scale": 1, "transform": "normal"},
+  "padding": 0,
+  "layoutDirection": "floating",
+  "tiles": [
+    {"x": 0, "y": 0, "width": 0.5, "height": 1},
+    {"x": 0.75, "y": 0, "width": 0.25, "height": 1}
+  ]
+}

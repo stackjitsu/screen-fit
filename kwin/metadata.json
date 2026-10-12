@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "screen-fit-right",
+        "Name": "Screen Fit Right",
+        "Description": "One-shot saved frame adjustment for default native right tiling",
+        "Version": "1.0.0",
+        "License": "MIT",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}

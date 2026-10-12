@@ -1,0 +1,17 @@
+# Private measurements and legacy recovery data
+/fits.json
+/backups/
+# Machine-specific native recovery state and generated live receipts
+native-backup.json
+/kwin/diagnostics/live-validation.md
+/kwin/diagnostics/live-*.json
+# Python/test/generated artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.tmp
+*.bak
+*.log
+.coverage
+coverage/
